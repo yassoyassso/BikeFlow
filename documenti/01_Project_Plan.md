@@ -13,7 +13,7 @@
 | Data | 18 novembre 2026 |
 | Gruppo | Sara Onunifi, Yassir khariche, Mohamed Amine Guelmine |
 | Repository GitHub | https://github.com/ykhariche-cell/BikeFlow |
-| Condiviso con | garganti (professore), silviabonfanti (esercitatrice) |
+| Condiviso con | Garganti (professore), Silviabonfanti (esercitatrice) |
 
 ### Componenti del gruppo
 
