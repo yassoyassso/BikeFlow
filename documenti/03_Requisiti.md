@@ -63,4 +63,10 @@ Il sistema deve essere progettato su ecplise in linguaggio java
 ecc
 ## 3.4 regole 
 tipo che il cliente può prenotare solo bici disponibili e non più di una alla volta
-## 3.5 
+## 3.5 CASI D'USO
+I principali attori che interagiscono con il sistema BikeFlow sono:
+* Il cliente/l'utente, che utilizza il servizio;
+* l'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma;
+* l'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze;
+* l'operatore che interviene fisicamente in caso di guasti idk.
+  
