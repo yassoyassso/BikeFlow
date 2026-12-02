@@ -15,13 +15,15 @@ Si elencano le funionalità che il software deve avere in base agli attori elenc
 * paga
 * contatta l’assistenza
 * scan
+* segnala bug
   
 ### 3.1.2 l’amministrazione:
 * fare modifiche ai costi
-* aggiorna stazioni 
-* aggiorna biciclette
+* accede ai dati delle stazioni e biciclette
+* modifica i dai delle bici
 * accesso ai dati del cliente 
 * accesso al report giornaliero
+* riceve le segnaletiche da parte degli operatori e dall'assistenza
 
 ### togliamo? l’app:
 * verifica disponibilità bici e stazioni
@@ -34,6 +36,8 @@ Si elencano le funionalità che il software deve avere in base agli attori elenc
 * mettersi in contatto col cliente
 * accesso ai dati del cliente
 * accesso ai dati della stazione e bici
+* segnala problematiche del sistema all'amministratore
+* riceve le segnalazioni di bug
   
 ### 3.1.4 operatore:
 * si occupa di raccogliere le bici 
@@ -44,7 +48,9 @@ Si elencano le funionalità che il software deve avere in base agli attori elenc
 * deve segnalare all'amministratore lo stato della bici e delle stazioni.
 
 ### sistema di pagamento
+* offre il servizio di pagamento 
 ### sistema di geolocalizzazione
+* fornisce il gps per le biciclette.
 
 
 
@@ -69,12 +75,24 @@ Altri requisiti da rispettare sono:
 * Sicurezza: le informazioni degli utenti e le operazioni amministrative devono essere protette da adeguati controlli di accesso (password con hash, permessi per ruolo).
 
 ## 3.3 VINCOLI DEL SISTEMA
-Il sistema deve essere progettato su ecplise in linguaggio java
-i diagrammi devono essere fatti in starUML
+* Il sistema deve essere progettato su ecplise in linguaggio java
+* i diagrammi devono essere fatti in starUML;
+* Linguaggio di programmazione: il sistema deve essere sviluppato utilizzando Java.
+* Database: il sistema deve utilizzare un database relazionale per memorizzare utenti, biciclette, prenotazioni e noleggi.
+* Autenticazione: l'accesso alle funzionalità riservate deve essere consentito solo agli utenti autenticati.
+* Ruoli: il sistema deve distinguere tra utenti e amministratori, assegnando a ciascuno permessi differenti.
+* Identificazione biciclette: ogni bicicletta deve essere identificata da un codice univoco.
+* Disponibilità: una bicicletta può essere prenotata o noleggiata soltanto se risulta disponibile.
+* Prenotazioni: non è consentito prenotare una bicicletta già prenotata o noleggiata.
+* Manutenzione: le biciclette segnalate come danneggiate o in manutenzione non possono essere noleggiate.
+* Sicurezza: le password degli utenti devono essere memorizzate in forma protetta.
+* Gestione amministrativa: le operazioni di amministrazione devono essere accessibili esclusivamente agli utenti con ruolo amministratore.
 
 ecc
 ## 3.4 regole 
-tipo che il cliente può prenotare solo bici disponibili e non più di una alla volta
+* il cliente può prenotare solo bici disponibili e non più di una alla volta
+* l'utente 
+* l'account del cliente deve essere verificato tramite email p sms
 ## 3.5 CASI D'USO
 I principali attori che interagiscono con il sistema BikeFlow sono:
 * Il cliente/l'utente, che utilizza il servizio;
