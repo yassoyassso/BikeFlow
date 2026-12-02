@@ -13,19 +13,15 @@ Si elencano le funionalità che il software deve avere in base agli attori elenc
 * noleggiarle
 * verificare la disponibilità tramite app
 * paga
-* contatta l’amministrazione
-* il cliente voluto da sara fa l’abbonamento
-* salvare una bici o stazione
+* contatta l’assistenza
 * scan
   
 ### 3.1.2 l’amministrazione:
 * fare modifiche ai costi
 * aggiorna stazioni 
 * aggiorna biciclette
-* manutenzione del sistema
 * accesso ai dati del cliente 
-* gestisce l’abbonamento
-* vedere il totale dei noleggi in un giorno ecc
+* accesso al report giornaliero
 ### togliamo? l’app:
 * verifica disponibilità bici e stazioni
 * verifica del parcheggio
@@ -34,9 +30,11 @@ Si elencano le funionalità che il software deve avere in base agli attori elenc
 * informazioni base 
 ### 3.1.3 l’assistenza cliente:
 * mettersi in contatto col cliente
+* accesso ai dati del cliente
+* accesso ai dati della stazione e bici
 ### 3.1.4 operatore:
-* si occupa di raccontarle le bici 
-* si occupa della manutenzione
+* si occupa di raccogliere le bici 
+* si occupa della manutenzione delle bici e stazioni
 
 # 3.2 REQUISITI NON FUNZIONALI:
 Il capitolo 9 del project plan parla dell’assicurazione della qualità interne esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
