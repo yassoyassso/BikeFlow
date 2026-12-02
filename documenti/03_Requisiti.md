@@ -91,8 +91,11 @@ Altri requisiti da rispettare sono:
 ecc
 ## 3.4 regole 
 * il cliente può prenotare solo bici disponibili e non più di una alla volta
-* l'utente 
-* l'account del cliente deve essere verificato tramite email p sms
+* l'account del cliente deve essere verificato tramite email o sms
+* l'utente deve per forza registrarsi
+* l' utente può segnalare qualsiasi tipo di problematica all' assistenza
+* l' utente deve essere attivo (3 mesi) altrimenti disattivazione account
+* una bici in manutenzione non risulta disponibile
 ## 3.5 CASI D'USO
 I principali attori che interagiscono con il sistema BikeFlow sono:
 * Il cliente/l'utente, che utilizza il servizio;
