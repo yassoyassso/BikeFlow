@@ -1,6 +1,13 @@
-# REQUISITI FUNZIONALI
+# REQUISITI 
 In questo documento si discutono i requisiti che il sistema deve avere, ovvero vincoli che deve rispettare, Grande sara
-### l’utente può:
+I principali attori che interagiscono con il sistema BikeFlow sono:
+* Il cliente/l'utente, che utilizza il servizio;
+* l'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma;
+* l'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze;
+* l'operatore che interviene fisicamente in caso di guasti idk.
+## 3.1 REQUISITI FUNZIONALI
+Si elencano le funionalità che il software deve avere in base agli attori elencati sopra.
+### 3.1.1 l’utente
 * registrazione
 * prenotare le bici
 * noleggiarle
@@ -11,7 +18,7 @@ In questo documento si discutono i requisiti che il sistema deve avere, ovvero v
 * salvare una bici o stazione
 * scan
   
-### l’amministrazione:
+### 3.1.2 l’amministrazione:
 * fare modifiche ai costi
 * aggiorna stazioni 
 * aggiorna biciclette
@@ -19,19 +26,19 @@ In questo documento si discutono i requisiti che il sistema deve avere, ovvero v
 * accesso ai dati del cliente 
 * gestisce l’abbonamento
 * vedere il totale dei noleggi in un giorno ecc
-### l’app:
+### togliamo? l’app:
 * verifica disponibilità bici e stazioni
 * verifica del parcheggio
 * permette di contattare l’assistenza
 * da indicazioni per raggiungere la bici
 * informazioni base 
-### l’assistenza cliente:
+### 3.1.3 l’assistenza cliente:
 * mettersi in contatto col cliente
-### operatore:
+### 3.1.4 operatore:
 * si occupa di raccontarle le bici 
 * si occupa della manutenzione
 
-# REQUISITI NON FUNZIONALI:
+# 3.2 REQUISITI NON FUNZIONALI:
 Il capitolo 9 del project plan parla dell’assicurazione della qualità interne esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
 Tramite gli appunti presi a lezione i requisiti non funzionali che il sistema deve avere secondo la tabella di Mccall sono:
 * Correttezza= fa quello che voglio?
@@ -51,3 +58,9 @@ Altri requisiti da rispettare sono:
 * Manutenibilità: il codice deve essere organizzato, leggibile e facile da modificare.
 * Sicurezza: le informazioni degli utenti e le operazioni amministrative devono essere protette da adeguati controlli di accesso (password con hash, permessi per ruolo).
 
+## 3.3 VINCOLI DEL SISTEMA
+Il sistema deve essere progettato su ecplise in linguaggio java
+ecc
+## 3.4 regole 
+tipo che il cliente può prenotare solo bici disponibili e non più di una alla volta
+## 3.5 
