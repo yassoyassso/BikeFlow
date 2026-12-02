@@ -22,19 +22,31 @@ Si elencano le funionalità che il software deve avere in base agli attori elenc
 * aggiorna biciclette
 * accesso ai dati del cliente 
 * accesso al report giornaliero
+
 ### togliamo? l’app:
 * verifica disponibilità bici e stazioni
 * verifica del parcheggio
 * permette di contattare l’assistenza
 * da indicazioni per raggiungere la bici
-* informazioni base 
+* informazioni base
+
 ### 3.1.3 l’assistenza cliente:
 * mettersi in contatto col cliente
 * accesso ai dati del cliente
 * accesso ai dati della stazione e bici
+  
 ### 3.1.4 operatore:
 * si occupa di raccogliere le bici 
 * si occupa della manutenzione delle bici e stazioni
+* deve consentire all’operatore di individuare la posizione della bicicletta in caso di malfunzionamento
+* deve consentire all’operatore di effettuare le manutenzioni necessarie
+* deve permettere all’operatore di ricevere le segnalazioni di manutenzione e/o malfunzionamenti
+* deve segnalare all'amministratore lo stato della bici e delle stazioni.
+
+### sistema di pagamento
+### sistema di geolocalizzazione
+
+
 
 # 3.2 REQUISITI NON FUNZIONALI:
 Il capitolo 9 del project plan parla dell’assicurazione della qualità interne esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
@@ -58,6 +70,8 @@ Altri requisiti da rispettare sono:
 
 ## 3.3 VINCOLI DEL SISTEMA
 Il sistema deve essere progettato su ecplise in linguaggio java
+i diagrammi devono essere fatti in starUML
+
 ecc
 ## 3.4 regole 
 tipo che il cliente può prenotare solo bici disponibili e non più di una alla volta
