@@ -45,8 +45,8 @@ La ripartizione segue cinque principi:
 | Componente | Account GitHub | Modulo | Ruolo di gestione |
 |---|---|---|---|
 | Sara Ounifi | saraounifi | Componente 1 – Utenti e amministrazione | Responsabile requisiti e modellazione |
-| Yassir Khariche | ykhariche-cell | Componente 3 – Prenotazioni e pagamenti | Project manager e architetto |
 | Amine Guelmine | Aamine00 | Componente 2 – Biciclette e stazioni | Responsabile design, qualità e test |
+| Yassir Khariche | ykhariche-cell | Componente 3 – Prenotazioni e pagamenti | Project manager e architetto |
 
 **Perché questi abbinamenti**
 
