@@ -7,12 +7,12 @@ La documentazione del progetto è suddivisa nelle seguenti sezioni:
 ### 1. Pianificazione del progetto
 - [Project Plan](documenti/01_Project_Plan.md)
 
-### 2. Analisi dei requisiti
-- [Requisiti funzionali e non funzionali](documenti/02_Requisiti.md)
-
-### 3. Gestione del progetto
+iti.md)
+### 2. Gestione del progetto
 - [Gestione del progetto](documenti/03_Gestione_Progetto.md)
 
+### 3. Analisi dei requisiti
+- [Requisiti funzionali e non funzionali](documenti/02_Requis
 
 
 ### 4. Progettazione del software
