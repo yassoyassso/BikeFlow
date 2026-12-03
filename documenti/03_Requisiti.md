@@ -89,7 +89,7 @@ Altri requisiti da rispettare sono:
 * Gestione amministrativa: le operazioni di amministrazione devono essere accessibili esclusivamente agli utenti con ruolo amministratore.
 
 ecc
-## 3.4 regole 
+## 3.4 REGOLE 
 * il cliente può prenotare solo bici disponibili e non più di una alla volta
 * l'account del cliente deve essere verificato tramite email o sms
 * l'utente deve per forza registrarsi
