@@ -1,82 +1,76 @@
 # REQUISITI 
-In questo documento si discutono i requisiti che il sistema deve avere, ovvero vincoli che deve rispettare, Grande sara
+In questo documento discutiamo i requisiti che il sistema deve avere ovvero i vincoli che deve rispettare. 
 I principali attori che interagiscono con il sistema BikeFlow sono:
-* Il cliente/l'utente, che utilizza il servizio;
-* l'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma;
-* l'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze;
-* l'operatore che interviene fisicamente in caso di guasti idk.
+* Il cliente/l'utente, che utilizza il servizio
+* L'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma
+* L'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze
+* L'operatore che interviene fisicamente in caso di guasti
 ## 3.1 REQUISITI FUNZIONALI
-Si elencano le funionalità che il software deve avere in base agli attori elencati sopra.
-### 3.1.1 l’utente
-* registrazione
-* prenotare le bici
-* noleggiarle
-* verificare la disponibilità tramite app
-* paga
-* contatta l’assistenza
-* scan
-* segnala bug
+Si elencano le funzionalità di ogni attore che il software deve includere.
+### 3.1.1 UTENTE:
+* Registrazione
+* Prenotazione delle bici
+* Noleggio
+* Verifica la disponibilità attraverso l'app
+* Paga
+* Contatta l’assistenza
+* Scannerizza
+* Segnalazione di bug
   
-### 3.1.2 l’amministrazione:
-* fare modifiche ai costi
-* accede ai dati delle stazioni e biciclette
-* modifica i dai delle bici
-* accesso ai dati del cliente 
-* accesso al report giornaliero
-* riceve le segnaletiche da parte degli operatori e dall'assistenza
+### 3.1.2 AMMINISTRAZIONE:
+* Effettua modifiche ai costi
+* Accede ai dati delle stazioni e biciclette
+* Modifica i dai delle bici
+* Accede ai dati del cliente 
+* Accede al report giornaliero
+* Riceve le segnaletiche da parte degli operatori e dall'assistenza
 
-### togliamo? l’app:
-* verifica disponibilità bici e stazioni
-* verifica del parcheggio
-* permette di contattare l’assistenza
-* da indicazioni per raggiungere la bici
-* informazioni base
+### APP:
+* Verifica disponibilità bici e stazioni
+* Verifica del parcheggio
+* Permette di contattare l’assistenza
+* Fornisce indicazioni per raggiungere la bici
+* Informazioni base
 
-### 3.1.3 l’assistenza cliente:
-* mettersi in contatto col cliente
-* accesso ai dati del cliente
-* accesso ai dati della stazione e bici
-* segnala problematiche del sistema all'amministratore
-* riceve le segnalazioni di bug
+### 3.1.3 ASSISTENZA CLIENTE:
+* Mettersi in contatto col cliente
+* Accesso ai dati del cliente
+* Accesso ai dati della stazione e bici
+* Segnala problematiche del sistema all'amministratore
+* Riceve le segnalazioni di bug
   
-### 3.1.4 operatore:
-* si occupa di raccogliere le bici 
-* si occupa della manutenzione delle bici e stazioni
-* deve consentire all’operatore di individuare la posizione della bicicletta in caso di malfunzionamento
-* deve consentire all’operatore di effettuare le manutenzioni necessarie
-* deve permettere all’operatore di ricevere le segnalazioni di manutenzione e/o malfunzionamenti
-* deve segnalare all'amministratore lo stato della bici e delle stazioni.
+### 3.1.4 OPERATORE:
+* Si occupa di raccogliere le bici 
+* Si occupa della manutenzione delle bici e stazioni
+* Deve consentire all’operatore di individuare la posizione della bicicletta in caso di malfunzionamento
+* Deve consentire all’operatore di effettuare le manutenzioni necessarie
+* Deve permettere all’operatore di ricevere le segnalazioni di manutenzione e/o malfunzionamenti
+* Deve segnalare all'amministratore lo stato della bici e delle stazioni
 
-### sistema di pagamento
-* offre il servizio di pagamento 
-### sistema di geolocalizzazione
-* fornisce il gps per le biciclette.
+### Sistema di pagamento
+* Offre il servizio di pagamento 
+### Sistema di geolocalizzazione
+* Fornisce il gps per le biciclette
 
 
 
 # 3.2 REQUISITI NON FUNZIONALI:
-Il capitolo 9 del project plan parla dell’assicurazione della qualità interne esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
-Tramite gli appunti presi a lezione i requisiti non funzionali che il sistema deve avere secondo la tabella di Mccall sono:
-* Correttezza= fa quello che voglio?
-* Affidabilità= lo fa sempre accuratamente?
-* Efficienza= funzionerà sul mio hardware nel modo migliore possibile?
-* Integrità= è sicuro?
-* Usabilità = posso eseguirlo?
+Il capitolo parla dell’assicurazione delle qualità interne e esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
+Secondo la tabella di Mccall i requisiti non funzionali che il sistema deve avere sono:
+* Correttezza= l'applicazione deve eseguire i requisiti specificati ovvero il sistema deve permettere all'utente di poter eseguire ogni azione e agli assistenti di poter comunicare con l'utente in maniera efficiente.
+* Affidabilità= il sistema deve funzionare correttamente e gestire gli errori.
+* Efficienza= le operazioni principali devono essere eseguite senza ritardi inutili perciò ogni azione svolta in prestazioni normali del sistema deve essere svolta in 2 secondi.
+* Integrità= l’identità degli utenti può essere protetta tramite un username, le credenziali degli utenti devono essere protette.
+* Usabilità = l’interfaccia deve essere intuitiva e facile da usare, l’utente deve essere in grado di installare l’app.
   
-Perciò:
-* correttezza: l’applicazione deve eseguire i requisiti specificati ovvero  il sistema deve permettere agli utenti di poter eseguire ogni azione, e agli assistenti di poter comunicare con l’utente in maniera efficiente.
-* Affidabilità: il sistema deve funzionare correttamente e gestire gli errori.
-* efficienza: le operazioni principali devono essere eseguite senza ritardi inutili perciò ogni azione svolta in prestazioni normali del sistema deve essere svolta in 2 secondi
-* Integrità:  l’identità degli utenti può essere protetta tramite un username, le credenziali degli utenti devono essere protette
-* Usabilità: l’interfaccia deve essere intuitiva e facile da usare, l’utente deve essere in grado di installare l’app.
 
 Altri requisiti da rispettare sono:
 * Manutenibilità: il codice deve essere organizzato, leggibile e facile da modificare.
 * Sicurezza: le informazioni degli utenti e le operazioni amministrative devono essere protette da adeguati controlli di accesso (password con hash, permessi per ruolo).
 
-## 3.3 VINCOLI DEL SISTEMA
-* Il sistema deve essere progettato su ecplise in linguaggio java
-* i diagrammi devono essere fatti in starUML;
+## 3.3 VINCOLI DEL SISTEMA:
+* Il sistema deve essere progettato su ecplise in linguaggio Java
+* I diagrammi devono essere fatti in starUML;
 * Linguaggio di programmazione: il sistema deve essere sviluppato utilizzando Java.
 * Database: il sistema deve utilizzare un database relazionale per memorizzare utenti, biciclette, prenotazioni e noleggi.
 * Autenticazione: l'accesso alle funzionalità riservate deve essere consentito solo agli utenti autenticati.
@@ -88,18 +82,17 @@ Altri requisiti da rispettare sono:
 * Sicurezza: le password degli utenti devono essere memorizzate in forma protetta.
 * Gestione amministrativa: le operazioni di amministrazione devono essere accessibili esclusivamente agli utenti con ruolo amministratore.
 
-ecc
-## 3.4 regole 
-* il cliente può prenotare solo bici disponibili e non più di una alla volta
-* l'account del cliente deve essere verificato tramite email o sms
-* l'utente deve per forza registrarsi
-* l' utente può segnalare qualsiasi tipo di problematica all' assistenza
-* l' utente deve essere attivo (3 mesi) altrimenti disattivazione account
-* una bici in manutenzione non risulta disponibile
-## 3.5 CASI D'USO
+## 3.4 REGOLE: 
+* Il cliente può prenotare solo le bici disponibili e non più di una alla volta.
+* L'account del cliente deve essere verificato tramite email o sms.
+* L'utente deve per forza registrarsi.
+* L' utente può segnalare qualsiasi tipo di problematica all' assistenza.
+* L' utente deve essere attivo (3 mesi) altrimenti l'account viene disattivato.
+* La bici in manutenzione non risulta disponibile.
+## 3.5 CASI D'USO:
 I principali attori che interagiscono con il sistema BikeFlow sono:
 * Il cliente/l'utente, che utilizza il servizio;
-* l'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma;
-* l'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze;
-* l'operatore che interviene fisicamente in caso di guasti idk.
+* L'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma;
+* L'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze;
+* L'operatore che interviene fisicamente in caso di guasti.
   
