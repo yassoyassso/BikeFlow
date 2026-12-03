@@ -191,10 +191,3 @@ La ripartizione delle ore per attività è nella sezione 12.4 del Project Plan. 
 
 **Presentazione orale (30 minuti).** Ogni componente presenta il proprio modulo e il proprio ruolo, in circa 8 minuti ciascuno, più circa 6 minuti per introduzione e dimostrazione dell’applicazione e dei test. Ognuno deve saper spiegare anche le scelte degli altri, perché le attività di analisi, design e test sono condivise.
 
-## 9. Modifiche alla ripartizione
-
-Le modifiche all’assegnazione di moduli o ruoli sono decise dal gruppo, registrate nella tabella seguente e riportate nella sezione 13 del Project Plan.
-
-| Versione | Data | Modifica |
-|---|---|---|
-| 1.0 | 03/12/2026 | Prima versione della divisione dei ruoli |
