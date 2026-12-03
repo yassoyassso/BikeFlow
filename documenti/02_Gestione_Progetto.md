@@ -51,8 +51,8 @@ La ripartizione segue cinque principi:
 **Perché questi abbinamenti**
 
 - **Componente 1 e requisiti e modellazione.** Il modulo Utenti e amministrazione definisce gli attori del sistema (cliente, abbonato, amministratore) e le relative funzioni: sono la materia prima dei requisiti e dei casi d’uso. Chi li specifica conosce meglio di tutti cosa questo modulo deve fare.
-- **Componente 3 e project manager e architetto.** Prenotazioni e pagamenti è il modulo che dipende sia dagli utenti sia dalle biciclette, quindi è il punto in cui l’integrazione è più delicata. Chi gestisce architettura, repository e integrazione dei moduli lo sviluppa con la visione d’insieme necessaria. Il project manager è inoltre il titolare del repository GitHub, e quindi gestisce accessi, protezione del branch *main* e release.
 - **Componente 2 e design, qualità e test.** Biciclette e stazioni contiene la logica più ricca di stati e transizioni (ciclo di vita della bicicletta, pattern State) e i casi più delicati di concorrenza. Sono gli stessi aspetti che il ruolo modella con i diagrammi comportamentali e verifica con i test.
+- **Componente 3 e project manager e architetto.** Prenotazioni e pagamenti è il modulo che dipende sia dagli utenti sia dalle biciclette, quindi è il punto in cui l’integrazione è più delicata. Chi gestisce architettura, repository e integrazione dei moduli lo sviluppa con la visione d’insieme necessaria. Il project manager è inoltre il titolare del repository GitHub, e quindi gestisce accessi, protezione del branch *main* e release.
 
 
 ## 3. Moduli di sviluppo
