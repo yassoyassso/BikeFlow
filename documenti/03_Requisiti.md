@@ -89,8 +89,7 @@ Altri requisiti da rispettare sono:
 * L' utente può segnalare qualsiasi tipo di problematica all' assistenza.
 * L' utente deve essere attivo (3 mesi) altrimenti l'account viene disattivato.
 * La bici in manutenzione non risulta disponibile.
-## 3.5 CASI D'USO:
-ecc
+
 ## 3.4 REGOLE 
 * il cliente può prenotare solo bici disponibili e non più di una alla volta
 * l'account del cliente deve essere verificato tramite email o sms
