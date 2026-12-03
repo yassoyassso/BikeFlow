@@ -57,7 +57,7 @@ La ripartizione segue cinque principi:
 
 ## 3. Moduli di sviluppo
 
-### 3.1 Componente 1 – Utenti e amministrazione (Sara Ounifi)
+### 3.1 Componente 1 – Utenti e amministrazione (Sara Ouninifi)
 
 | Voce | Contenuto |
 |---|---|
