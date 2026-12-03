@@ -5,9 +5,9 @@ I principali attori che interagiscono con il sistema BikeFlow sono:
 * L'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma
 * L'assistenza dei clienti che si mette in contatto con il cliente in caso di esigenze
 * L'operatore che interviene fisicamente in caso di guasti
-## 3.1 REQUISITI FUNZIONALI
+## 2.1 REQUISITI FUNZIONALI
 Si elencano le funzionalità di ogni attore che il software deve includere.
-### 3.1.1 UTENTE:
+### 2.1.1 UTENTE:
 * Registrazione
 * Prenotazione delle bici
 * Noleggio
@@ -17,7 +17,7 @@ Si elencano le funzionalità di ogni attore che il software deve includere.
 * Scannerizza
 * Segnalazione di bug
   
-### 3.1.2 AMMINISTRAZIONE:
+### 2.1.2 AMMINISTRAZIONE:
 * Effettua modifiche ai costi
 * Accede ai dati delle stazioni e biciclette
 * Modifica i dai delle bici
@@ -32,14 +32,14 @@ Si elencano le funzionalità di ogni attore che il software deve includere.
 * Fornisce indicazioni per raggiungere la bici
 * Informazioni base
 
-### 3.1.3 ASSISTENZA CLIENTE:
+### 2.1.3 ASSISTENZA CLIENTE:
 * Mettersi in contatto col cliente
 * Accesso ai dati del cliente
 * Accesso ai dati della stazione e bici
 * Segnala problematiche del sistema all'amministratore
 * Riceve le segnalazioni di bug
   
-### 3.1.4 OPERATORE:
+### 2.1.4 OPERATORE:
 * Si occupa di raccogliere le bici 
 * Si occupa della manutenzione delle bici e stazioni
 * Deve consentire all’operatore di individuare la posizione della bicicletta in caso di malfunzionamento
@@ -54,7 +54,7 @@ Si elencano le funzionalità di ogni attore che il software deve includere.
 
 
 
-# 3.2 REQUISITI NON FUNZIONALI:
+# 2.2 REQUISITI NON FUNZIONALI:
 Il capitolo parla dell’assicurazione delle qualità interne e esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
 Secondo la tabella di Mccall i requisiti non funzionali che il sistema deve avere sono:
 * Correttezza= l'applicazione deve eseguire i requisiti specificati ovvero il sistema deve permettere all'utente di poter eseguire ogni azione e agli assistenti di poter comunicare con l'utente in maniera efficiente.
@@ -68,7 +68,7 @@ Altri requisiti da rispettare sono:
 * Manutenibilità: il codice deve essere organizzato, leggibile e facile da modificare.
 * Sicurezza: le informazioni degli utenti e le operazioni amministrative devono essere protette da adeguati controlli di accesso (password con hash, permessi per ruolo).
 
-## 3.3 VINCOLI DEL SISTEMA:
+## 2.3 VINCOLI DEL SISTEMA:
 * Il sistema deve essere progettato su ecplise in linguaggio Java
 * I diagrammi devono essere fatti in starUML;
 * Linguaggio di programmazione: il sistema deve essere sviluppato utilizzando Java.
@@ -82,7 +82,7 @@ Altri requisiti da rispettare sono:
 * Sicurezza: le password degli utenti devono essere memorizzate in forma protetta.
 * Gestione amministrativa: le operazioni di amministrazione devono essere accessibili esclusivamente agli utenti con ruolo amministratore.
 
-## 3.4 REGOLE: 
+## 2.4 REGOLE: 
 * Il cliente può prenotare solo le bici disponibili e non più di una alla volta.
 * L'account del cliente deve essere verificato tramite email o sms.
 * L'utente deve per forza registrarsi.
@@ -90,14 +90,14 @@ Altri requisiti da rispettare sono:
 * L' utente deve essere attivo (3 mesi) altrimenti l'account viene disattivato.
 * La bici in manutenzione non risulta disponibile.
 
-## 3.4 REGOLE 
+## 2.4 REGOLE 
 * il cliente può prenotare solo bici disponibili e non più di una alla volta
 * l'account del cliente deve essere verificato tramite email o sms
 * l'utente deve per forza registrarsi
 * l' utente può segnalare qualsiasi tipo di problematica all' assistenza
 * l' utente deve essere attivo (3 mesi) altrimenti disattivazione account
 * una bici in manutenzione non risulta disponibile
-## 3.5 CASI D'USO
+## 2.5 CASI D'USO
 I principali attori che interagiscono con il sistema BikeFlow sono:
 * Il cliente/l'utente, che utilizza il servizio;
 * L'amministratore, che gestisce i dati del cliente e delle bici, in generale gestisce la piattaforma;
