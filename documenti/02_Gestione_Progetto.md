@@ -54,7 +54,6 @@ La ripartizione segue cinque principi:
 - **Componente 3 e project manager e architetto.** Prenotazioni e pagamenti è il modulo che dipende sia dagli utenti sia dalle biciclette, quindi è il punto in cui l’integrazione è più delicata. Chi gestisce architettura, repository e integrazione dei moduli lo sviluppa con la visione d’insieme necessaria. Il project manager è inoltre il titolare del repository GitHub, e quindi gestisce accessi, protezione del branch *main* e release.
 - **Componente 2 e design, qualità e test.** Biciclette e stazioni contiene la logica più ricca di stati e transizioni (ciclo di vita della bicicletta, pattern State) e i casi più delicati di concorrenza. Sono gli stessi aspetti che il ruolo modella con i diagrammi comportamentali e verifica con i test.
 
-*Nota.* L’assegnazione dei nomi può essere modificata dal gruppo, a patto di mantenere i principi della sezione 1; ogni modifica va registrata nella sezione 9.
 
 ## 3. Moduli di sviluppo
 
