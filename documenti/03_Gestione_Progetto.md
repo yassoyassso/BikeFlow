@@ -1,4 +1,4 @@
-**PROJECT MANAGEMENT – ORGANIZZAZIONE DEL GRUPPO**
+## **PROJECT MANAGEMENT – ORGANIZZAZIONE DEL GRUPPO**
 
 # BikeFlow – Divisione dei ruoli e delle responsabilità
 
@@ -88,8 +88,9 @@ Le interfacce tra i tre moduli sono concordate insieme all’inizio di ogni iter
 | Integrazione | Strato di accesso al database (DAO), integrazione dei moduli a fine iterazione, consegna finale |
 | Manutenzione | Refactoring e documento di Maintenance |
 
-**Documenti:** 1 – Project Plan, 3 – Project Management, 6 – Maintenance; sezione architettura del documento 4. **Pacchetti di lavoro:** WP2, WP3c, WP9, WP12 e la parte di WP11 sui documenti 1, 3 e 6.
-**Autorità:** decide il merge delle pull request sul branch *main* dopo la review e dichiara chiusa l’iterazione.
+* **Documenti:** 1 – Project Plan, 3 – Project Management, 6 – Maintenance; sezione architettura del documento 4.
+* **Pacchetti di lavoro:** WP2, WP3c, WP9, WP12 e la parte di WP11 sui documenti 1, 3 e 6.
+* **Autorità:** decide il merge delle pull request sul branch *main* dopo la review e dichiara chiusa l’iterazione.
 
 ### 4.2 Responsabile requisiti e modellazione (Sara Ouninifi) – 34 ore
 
@@ -102,8 +103,9 @@ Le interfacce tra i tre moduli sono concordate insieme all’inizio di ogni iter
 | Progetto StarUML | Cura del file di progetto e coerenza tra i diagrammi |
 | Qualità del software | Caratteristiche di qualità richieste nel documento dei requisiti |
 
-**Documenti:** 3 – Requisiti; sezione diagrammi di analisi del documento 4. **Pacchetti di lavoro:** WP1, WP3 e la parte di WP11 sul documento 3.
-**Autorità:** valida che ogni funzione implementata corrisponda a un caso d’uso approvato.
+* **Documenti:** 3 – Requisiti; sezione diagrammi di analisi del documento 4.
+* **Pacchetti di lavoro:** WP1, WP3 e la parte di WP11 sul documento 3.
+* **Autorità:** valida che ogni funzione implementata corrisponda a un caso d’uso approvato.
 
 ### 4.3 Responsabile design, qualità e test (Amine Guelmine) – 33 ore
 
@@ -116,8 +118,9 @@ Le interfacce tra i tre moduli sono concordate insieme all’inizio di ogni iter
 | Test | Piano di test, convenzioni JUnit, test di integrazione, misura della copertura |
 | Qualità | Metriche e strumenti di controllo, coordinamento delle code review |
 
-**Documenti:** 5 – Testing; sezione progettazione di dettaglio del documento 4. **Pacchetti di lavoro:** WP3b, WP10 e la parte di WP11 sul documento 5.
-**Autorità:** può bloccare una pull request che non supera i test o non rispetta le convenzioni.
+* **Documenti:** 5 – Testing; sezione progettazione di dettaglio del documento 4.
+* **Pacchetti di lavoro:** WP3b, WP10 e la parte di WP11 sul documento 5.
+* **Autorità:** può bloccare una pull request che non supera i test o non rispetta le convenzioni.
 
 **Regola sui test.** Ogni componente scrive i test del proprio modulo; il responsabile del ruolo definisce cosa testare e come, scrive i test di integrazione e verifica la copertura. In questo modo i test non diventano compito di una sola persona.
 
@@ -168,9 +171,9 @@ La ripartizione delle ore per attività è nella sezione 12.4 del Project Plan. 
 
 ## 8. Decisioni, contributi individuali e presentazione
 
-**Decisioni.** Il gruppo ha uno schema democratico decentralizzato (Project Plan 3.3). Le decisioni tecniche importanti, come le interfacce tra i moduli, la scelta dei pattern e le modifiche al calendario, sono prese insieme in riunione e registrate. Se non si trova un accordo, decide il responsabile del ruolo competente.
+* **Decisioni.** Il gruppo ha uno schema democratico decentralizzato (Project Plan 3.3). Le decisioni tecniche importanti, come le interfacce tra i moduli, la scelta dei pattern e le modifiche al calendario, sono prese insieme in riunione e registrate. Se non si trova un accordo, decide il responsabile del ruolo competente.
 
-**Tracciabilità.** I contributi di ciascuno sono verificabili dal professore tramite le issue assegnate a una persona, le pull request con la relativa review, i commit collegati alle issue e il registro delle ore.
+* **Tracciabilità.** I contributi di ciascuno sono verificabili dal professore tramite le issue assegnate a una persona, le pull request con la relativa review, i commit collegati alle issue e il registro delle ore.
 
-**Presentazione orale (30 minuti).** Ogni componente presenta il proprio modulo e il proprio ruolo, in circa 8 minuti ciascuno, più circa 6 minuti per introduzione e dimostrazione dell’applicazione e dei test. Ognuno deve saper spiegare anche le scelte degli altri, perché le attività di analisi, design e test sono condivise.
+* **Presentazione orale (30 minuti).** Ogni componente presenta il proprio modulo e il proprio ruolo, in circa 8 minuti ciascuno, più circa 6 minuti per introduzione e dimostrazione dell’applicazione e dei test. Ognuno deve saper spiegare anche le scelte degli altri, perché le attività di analisi, design e test sono condivise.
 
