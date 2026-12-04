@@ -101,7 +101,7 @@ Il progetto sarà realizzato da un gruppo di tre studenti. Il lavoro è organizz
 
 ### 3.2 Ruoli di gestione
 
-I ruoli sono **definiti ma non ancora assegnati** ai componenti. L’assegnazione sarà registrata nel documento di Project Management, con una persona di riferimento per ogni ruolo. Con tre componenti, due dei ruoli (tipicamente project manager e configuration manager) possono essere accorpati; ogni componente avrà comunque almeno un ruolo di gestione oltre alla responsabilità di un modulo.
+L’assegnazione è registrata nel documento di Project Management, con una persona di riferimento per ogni ruolo. Con tre componenti, due dei ruoli ( project manager e configuration manager) sono stati accorpati; ogni componente ha  comunque almeno un ruolo di gestione oltre alla responsabilità di un modulo.
 
 | Ruolo | Responsabilità |
 |---|---|
@@ -112,7 +112,7 @@ I ruoli sono **definiti ma non ancora assegnati** ai componenti. L’assegnazion
 
 ### 3.3 Schema organizzativo
 
-Il gruppo adotta uno schema di tipo **democratico decentralizzato** (tra pari), adatto a tre persone con lo stesso livello di esperienza. Le decisioni tecniche importanti sono prese insieme; la responsabilità del singolo modulo e del singolo ruolo resta della persona assegnata.
+Il gruppo ha adottato uno schema di tipo **democratico decentralizzato** (tra pari), adatto a tre persone con lo stesso livello di esperienza. Le decisioni tecniche importanti sono prese insieme; la responsabilità del singolo modulo e del singolo ruolo resta della persona assegnata.
 
 ### 3.4 Responsabilità condivise
 
@@ -206,15 +206,15 @@ Il gruppo monitora i rischi durante tutto il progetto e li rivede alla fine di o
 
 Il progetto coinvolge tre studenti. Ognuno è responsabile di un modulo di sviluppo (sezione 3.1) e di almeno un ruolo di gestione (sezione 3.2), assegnati come indicato nel documento di Project Management.
 
-### 7.1 Componente 1 – Utenti e amministrazione
+### 7.1 Componente 1: Sara Onunifi – Utenti e amministrazione
 
 Registrazione degli utenti; accesso e autenticazione; gestione del profilo; gestione degli abbonamenti; funzionalità amministrative; amministrazione degli utenti.
 
-### 7.2 Componente 2 – Biciclette e stazioni
+### 7.2 Componente 2: Amine Guelmine – Biciclette e stazioni
 
 Gestione delle informazioni sulle biciclette; gestione delle stazioni; disponibilità delle biciclette; gestione dello stato delle biciclette; gestione della manutenzione; segnalazione dei problemi.
 
-### 7.3 Componente 3 – Prenotazioni e pagamenti
+### 7.3 Componente 3: Yassir Khariche– Prenotazioni e pagamenti
 
 Prenotazione delle biciclette; avvio dei noleggi; conclusione dei noleggi; storico dei noleggi; calcolo dei costi; gestione dei pagamenti.
 
@@ -295,17 +295,17 @@ Il progetto è suddiviso in pacchetti di lavoro per organizzare le attività e d
 | Pacchetto | Attività | Responsabile | Iter. |
 |---|---|---|---|
 | WP1 – Analisi dei requisiti | Identificare attori e requisiti funzionali e non funzionali | Resp. requisiti e modellazione | Avvio, It.1–4 |
-| WP2 – Pianificazione | Definire obiettivi, calendario, rischi e responsabilità | Project manager | Avvio |
+| WP2 – Pianificazione | Definire obiettivi, calendario, rischi e responsabilità | Project manager(Yassir Khariche) | Avvio |
 | WP3 – Modellazione UML | Creare i diagrammi UML richiesti | Resp. requisiti e modellazione | Avvio, It.1–3 |
-| WP4 – Gestione utenti | Registrazione, accesso e profili | Componente 1 | It.1 |
-| WP5 – Biciclette e stazioni | Biciclette, stazioni, disponibilità, guasti e manutenzione | Componente 2 | It.1, It.3 |
-| WP6 – Gestione noleggi | Prenotazioni, noleggi e restituzioni | Componente 3 | It.2 |
-| WP7 – Gestione pagamenti | Calcolo dei costi e pagamenti simulati | Componente 3 | It.2 |
-| WP8 – Abbonamenti e amministrazione | Abbonamenti, funzioni amministrative, report | Componente 1 | It.3, It.4 |
-| WP9 – Database e integrazione | Accesso al database e integrazione dei moduli | Configuration manager | It.1–4 |
+| WP4 – Gestione utenti | Registrazione, accesso e profili | Sara Onunifi | It.1 |
+| WP5 – Biciclette e stazioni | Biciclette, stazioni, disponibilità, guasti e manutenzione | Amine Guelmine | It.1, It.3 |
+| WP6 – Gestione noleggi | Prenotazioni, noleggi e restituzioni | Yassir Khariche | It.2 |
+| WP7 – Gestione pagamenti | Calcolo dei costi e pagamenti simulati | Yassir Khariche | It.2 |
+| WP8 – Abbonamenti e amministrazione | Abbonamenti, funzioni amministrative, report | Sara Onunifi| It.3, It.4 |
+| WP9 – Database e integrazione | Accesso al database e integrazione dei moduli | Configuration manager(Yassir khariche) | It.1–4 |
 | WP10 – Test | Implementare ed eseguire test JUnit, misurare la copertura | Resp. qualità e test | It.1–4 |
-| WP11 – Documentazione | Preparare la documentazione tecnica (6 documenti) | Project manager | It.1–4 |
-| WP12 – Consegna finale | Verificare l’applicazione e preparare la presentazione | Project manager | Chiusura |
+| WP11 – Documentazione | Preparare la documentazione tecnica (6 documenti) | Project manager(Yassir Khariche) | It.1–4 |
+| WP12 – Consegna finale | Verificare l’applicazione e preparare la presentazione | Project manager(Yassir Khariche) | Chiusura |
 
 L’avanzamento è monitorato tramite le issue GitHub, le milestone e la bacheca del progetto.
 
@@ -327,7 +327,7 @@ L’avanzamento è monitorato tramite le issue GitHub, le milestone e la bacheca
 
 ### 11.2 Risorse hardware
 
-Ogni componente del gruppo utilizza un computer personale adatto allo sviluppo Java. È necessaria una connessione Internet per accedere a GitHub e condividere i file del progetto.
+Ogni componente del gruppo utilizza un computer personale adatto allo sviluppo Java e una connessione Internet per accedere a GitHub e condividere i file del progetto.
 
 ### 11.3 Risorse umane
 
