@@ -1,20 +1,3 @@
-# gestione progetto
-come ci dividiamo il lavoro
-definiamo tre ruoli principali
-# ACCOSTAMENTO CASI UML CON IL CICLO DI VITA DEL SOFTWARE
-
-È possibile associare le diverse fasi dello sviluppo del software ai diagrammi UML più adatti, essi fungono come strumento di comunicazione e analisi per il team.  
-Nelle diverse fasi del ciclo di vita del software vengono usati nelle seguenti maniere:
-* analisi dei requisiti: lo scopo dell’UML è quello di capire e specificare i requisiti del sistema agli stakeholder e perciò
-  vengono usati diagrammi di casi d’uso,di  attività e di  stato.
-* Progettazione: l’UML serve a definire l’architettura e le interazioni, e vengono usati diagrammi di classe, sequenza,
-  componenti e distribuzione.
-* Implementazione: fungono come guida per gli sviluppatori e vengono usati diagrammi di classi e sequenza.
-* Verifica e validazione: l’UML aiuta a progettare i test e verificare la correttezza del sistema e si usano i casi d’uso,
-  attività e stato.
-* Manutenzione ed evoluzione: lo scopo è quello di documentare e aggiornare il sistema, facilitando le modifiche e
-  aggiornamenti, e per far ciò si possono usare tutti i diagrammi precedenti.
-
 **PROJECT MANAGEMENT – ORGANIZZAZIONE DEL GRUPPO**
 
 # BikeFlow – Divisione dei ruoli e delle responsabilità
@@ -24,9 +7,9 @@ Nelle diverse fasi del ciclo di vita del software vengono usati nelle seguenti m
 | Corso | Ingegneria del software, a.a. 2026/2027 |
 | Documento | Project Management – sezione «Organizzazione del gruppo» |
 | Riferimento | Project Plan v1.2, sezioni 3, 7, 10 e 12.4 |
-| Versione | 1.0 (bozza per approvazione) |
+| Versione | 1.2 |
 | Data | 3 dicembre 2026 |
-| Repository | https://github.com/ykhariche-cell/BikeFlow |
+| Repository | https://github.com/yassoyassso/BikeFlow |
 
 ## 1. Scopo e principi
 
@@ -105,7 +88,7 @@ Le interfacce tra i tre moduli sono concordate insieme all’inizio di ogni iter
 | Integrazione | Strato di accesso al database (DAO), integrazione dei moduli a fine iterazione, consegna finale |
 | Manutenzione | Refactoring e documento di Maintenance |
 
-**Documenti:** 1 – Project Plan, 2 – Project Management, 6 – Maintenance; sezione architettura del documento 4. **Pacchetti di lavoro:** WP2, WP3c, WP9, WP12 e la parte di WP11 sui documenti 1, 2 e 6.
+**Documenti:** 1 – Project Plan, 3 – Project Management, 6 – Maintenance; sezione architettura del documento 4. **Pacchetti di lavoro:** WP2, WP3c, WP9, WP12 e la parte di WP11 sui documenti 1, 3 e 6.
 **Autorità:** decide il merge delle pull request sul branch *main* dopo la review e dichiara chiusa l’iterazione.
 
 ### 4.2 Responsabile requisiti e modellazione (Sara Ouninifi) – 34 ore
@@ -156,7 +139,7 @@ Le interfacce tra i tre moduli sono concordate insieme all’inizio di ogni iter
 | Integrazione dei moduli | R | C | C |
 | Piano di test, copertura, metriche | C | C | R |
 | Refactoring | R | C | C |
-| Documentazione | 1, 2, 6 | 3 | 5 |
+| Documentazione | 1, 3, 6 | 2 | 5 |
 | Documento 4 – Design | architettura | analisi | dettaglio e comportamento |
 | Presentazione finale | tutti | tutti | tutti |
 
