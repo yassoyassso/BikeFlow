@@ -9,10 +9,9 @@
 | Corso | Ingegneria del software |
 | Anno accademico | 2026/2027 |
 | Documento | Project Plan – Piano di progetto |
-| Versione | 1.0 |
 | Data | 18 novembre 2026 |
 | Gruppo | Sara Onunifi, Yassir khariche, Mohamed Amine Guelmine |
-| Repository GitHub | https://github.com/ykhariche-cell/BikeFlow |
+| Repository GitHub | https://github.com/yassoyassso/BikeFlow |
 | Condiviso con | Garganti (professore), Silviabonfanti (esercitatrice) |
 
 ### Componenti del gruppo
@@ -20,16 +19,9 @@
 | Nome e cognome | Matricola | Account GitHub |
 |---|---|---|
 | Sara Ounifi | 1099090 | saraounifi |
-| Yassir Khariche | 1099122 | ykhariche-cell |
+| Yassir Khariche | 1099122 | yassoyassso |
 | Amine Guelmine | 1081219 | Aamine00 |
 
-*L’assegnazione dei moduli (Componente 1, 2, 3) e dei ruoli di gestione ai singoli componenti non è ancora definita e sarà registrata nel documento di Project Management.*
-
-### Storia delle versioni
-
-| Versione | Data | Modifiche |
-|---|---|---|
-| 1.0 | 18/11/2026 | Prima versione del piano di progetto |
 
 *Documento strutturato secondo i punti del Capitolo 2.1 indicati nel materiale del corso.*
 
@@ -50,7 +42,6 @@ Attraverso l’applicazione, gli utenti possono registrarsi, effettuare l’acce
 - Calcolare i costi in base alla durata e al tipo di abbonamento.
 - Consentire agli amministratori di gestire biciclette e stazioni.
 - Monitorare le attività di manutenzione e i problemi segnalati.
-- aggiungiamo un operatore fisico che si occupa della manutenzione?
 
 ### 1.3 Ambito del progetto
 
