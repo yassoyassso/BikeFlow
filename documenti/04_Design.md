@@ -10,3 +10,14 @@ questo documento deve spiegare le scelte progettuali fatte per trasformare i req
 | 6. Design pattern | Soluzioni progettuali adottate e motivazioni |
 | 7. Progettazione del database | Organizzazione e relazioni tra i dati |
 | 8. Interfaccia utente | Struttura delle schermate e interazioni |
+
+## 1. INTRODUZIONE
+Questo documento deve spiegare le scelte progettuali fatte per trasformare i requisiti di BikeFlow in una struttura software concreta.
+## 2. ARCHITETTURA SOFTWARE
+## 3. PROGETTAZIONE DEI COMPONENTI
+## 4. PROGETTAZIONE DELLE CLASSI
+## 5. DIAGRAMMI UML
+ricollegamento uml
+## 6. DESIGN PATTERN
+## 7. PROGETTAZIONE DEL DATABASE
+## 8. INTERFACCIA UTENTE
