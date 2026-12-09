@@ -16,6 +16,7 @@ Questo documento deve spiegare le scelte progettuali fatte per trasformare i req
 ## 2. ARCHITETTURA SOFTWARE
 ## 3. PROGETTAZIONE DEI COMPONENTI
 ## 4. PROGETTAZIONE DELLE CLASSI
+
 ## 5. DIAGRAMMI UML
 ricollegamento uml
 ## 6. DESIGN PATTERN
