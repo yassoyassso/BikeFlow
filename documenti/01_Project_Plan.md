@@ -59,7 +59,7 @@ Il risultato atteso è un’applicazione funzionante e documentata che implement
 
 ## 2. Modello di processo
 
-Il progetto seguirà un modello **iterativo e incrementale guidato dai casi d’uso**, a timebox. Organizziomao  il lavoro è organizzato in una fase di avvio, quattro iterazioni di due settimane e una chiusura finale??
+Il progetto BikeFlow seguirà il Rational Unified Process (RUP), un modello di sviluppo iterativo e incrementale, orientato agli oggetti e guidato dai casi d'uso a timebox. 
 
 **Avvio.** Si definiscono perimetro, requisiti ad alto livello, use case diagram, class diagram di dominio e architettura di massima. Si configurano repository, progetto Maven e board GitHub. La fase produce il project plan e la prima versione della specifica dei requisiti.
 
