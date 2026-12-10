@@ -10,7 +10,7 @@
 | Anno accademico | 2026/2027 |
 | Documento | Project Plan – Piano di progetto |
 | Data | 18 novembre 2026 |
-| Gruppo | Sara Onunifi, Yassir khariche, Mohamed Amine Guelmine |
+| Gruppo | Sara Ounifi, Yassir khariche, Mohamed Amine Guelmine |
 | Repository GitHub | https://github.com/yassoyassso/BikeFlow |
 | Condiviso con | Garganti (professore), Silviabonfanti (esercitatrice) |
 
