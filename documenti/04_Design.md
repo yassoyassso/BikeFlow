@@ -1,5 +1,5 @@
 ## design
-questo documento deve spiegare le scelte progettuali fatte per trasformare i requisiti di BikeFlow in una struttura software concreta.
+Questo documento spiega le scelte progettuali fatte per trasformare i requisiti di BikeFlow in una struttura software concreta.
 | Sezione |  |
 |---|---|
 | 1. Introduzione | Scopo e contenuti del documento |
