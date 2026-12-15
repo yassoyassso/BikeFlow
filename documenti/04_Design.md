@@ -51,56 +51,56 @@ Questo componente consente di mantenere il controllo generale sul funzionamento 
 
 ## 4. PROGETTAZIONE DELLE CLASSI
 Si desceivono le classi che volgono tali operazioni:
-### 1. UTENTE
+#### 1. UTENTE
 Rappresenta una persona registrata su BikeFlow.
 - Responsabilità: gestire le informazioni dell'account e l'autenticazione.
 - Attributi: idUtente, nome, email, telefono, password.
 - Metodi: accesso().
-### 2. AMMINISTRATORE
+#### 2. AMMINISTRATORE
 Rappresenta un utente con privilegi amministrativi.
 - Responsabilità: gestire le operazioni di amministrazione.
 - Attributi: eredita quelli di Utente.
 - Metodi: modificaCosti(), accessoDati(), consultaReport(), riceveSegnalazione().
-### 3. PRENOTAZIONE
+#### 3. PRENOTAZIONE
 Rappresenta la prenotazione di una bicicletta da parte di un utente.
 - Responsabilità: gestire la prenotazione e la sua scadenza.
 - Attributi: idPrenotazione, stato, scadenza.
 - Metodi: convertiInNoleggio().
-### 4. BICICLETTA
+#### 4. BICICLETTA
 Rappresenta una bicicletta presente nel sistema.
 - Responsabilità: mantenere le informazioni e lo stato della bicicletta.
 - Attributi: idBicicletta, codice, stato.
 - Metodi: cambiaStato(), isDisponibile().
-### 5. STAZIONE
+#### 5. STAZIONE
 Rappresenta una stazione di BikeFlow.
 - Responsabilità: gestire la disponibilità delle biciclette e dei posti.
 - Attributi: idStazione, nome, capacitàMax.
 - Metodi: getDisponibili(), getPostiLiberi().
-### 6. NOLEGGIO
+#### 6. NOLEGGIO
 Rappresenta l'utilizzo di una bicicletta da parte di un utente.
 - Responsabilità: gestire l'inizio, la conclusione e il costo del noleggio.
 - Attributi: idNoleggio, inizio, fine, costoCalcolato.
 - Metodi: termina(), calcolaCosto().
-### 7. PAGAMENTO
+#### 7. PAGAMENTO
 Rappresenta il pagamento relativo a un noleggio.
 - Responsabilità: registrare e simulare il pagamento.
 - Attributi: importo, metodo.
 - Metodi: eseguiSimulato().
-### 8. TARIFFA
+#### 8. TARIFFA
 Definisce le regole utilizzate per calcolare il costo del servizio.
 - Responsabilità: determinare il costo di un noleggio.
 - Metodi: calcolaCosto().
-### 9. STATO BICICLETTE
+#### 9. STATO BICICLETTE
 Rappresenta i possibili stati di una bicicletta.
 - Responsabilità: definire gli stati ammessi, ad esempio disponibile, prenotata, noleggiata e in manutenzione.
 - Attributi: non necessariamente ne servono.
 - Metodi: nel tuo diagramma hai inserito prenota(), avviaNoleggio(), restituisci() e manutenzione().
-### 10. SEGNALAZIONE GUASTO
+#### 10. SEGNALAZIONE GUASTO
 Rappresenta una segnalazione relativa a un problema di una bicicletta.
 - Responsabilità: registrare e gestire le segnalazioni.
 - Attributi: descrizione, stato.
 - Metodi: chiudiSegnalazione().
-### 11. MANUTENZIONE
+#### 11. MANUTENZIONE
 Rappresenta un intervento di manutenzione su una bicicletta.
 - Responsabilità: registrare e gestire gli interventi.
 - Attributi: intervento, dataInizio.
