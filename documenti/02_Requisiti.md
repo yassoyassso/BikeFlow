@@ -25,21 +25,21 @@ Si elencano le funzionalità di ogni attore che il software deve includere.
 * Accede al report giornaliero
 * Riceve le segnaletiche da parte degli operatori e dall'assistenza
 
-### APP:
+### APP: // chat dice che dobbiamo rimuoverlo perchè è il sistema stesso
 * Verifica disponibilità bici e stazioni
 * Verifica del parcheggio
 * Permette di contattare l’assistenza
 * Fornisce indicazioni per raggiungere la bici
 * Informazioni base
 
-### 2.1.3 ASSISTENZA CLIENTE:
+### 2.1.3 ASSISTENZA CLIENTE: // da inserire neòl PJP
 * Mettersi in contatto col cliente
 * Accesso ai dati del cliente
 * Accesso ai dati della stazione e bici
 * Segnala problematiche del sistema all'amministratore
 * Riceve le segnalazioni di bug
   
-### 2.1.4 OPERATORE:
+### 2.1.4 OPERATORE: ** DA INSERIRE NEL PJP**
 * Si occupa di raccogliere le bici 
 * Si occupa della manutenzione delle bici e stazioni
 * Deve consentire all’operatore di individuare la posizione della bicicletta in caso di malfunzionamento
@@ -49,7 +49,7 @@ Si elencano le funzionalità di ogni attore che il software deve includere.
 
 ### Sistema di pagamento
 * Offre il servizio di pagamento 
-### Sistema di geolocalizzazione
+### Sistema di geolocalizzazione ** NEL PJP ABBIAMO DETTO CHE NON VERRA' MESSO ** 
 * Fornisce il gps per le biciclette
 
 
@@ -57,16 +57,15 @@ Si elencano le funzionalità di ogni attore che il software deve includere.
 # 2.2 REQUISITI NON FUNZIONALI:
 Il capitolo parla dell’assicurazione delle qualità interne e esterne, che è parte integrante del processo di sviluppo, ci concentriamo su quelle esterne che devono assicurare un funzionamento adeguato del sistema.  
 Secondo la tabella di Mccall i requisiti non funzionali che il sistema deve avere sono:
-* Correttezza= l'applicazione deve eseguire i requisiti specificati ovvero il sistema deve permettere all'utente di poter eseguire ogni azione e agli assistenti di poter comunicare con l'utente in maniera efficiente.
-* Affidabilità= il sistema deve funzionare correttamente e gestire gli errori.
-* Efficienza= le operazioni principali devono essere eseguite senza ritardi inutili perciò ogni azione svolta in prestazioni normali del sistema deve essere svolta in 2 secondi.
-* Integrità= l’identità degli utenti può essere protetta tramite un username, le credenziali degli utenti devono essere protette.
-* Usabilità = l’interfaccia deve essere intuitiva e facile da usare, l’utente deve essere in grado di installare l’app.
+* **Correttezza**= l'applicazione deve eseguire i requisiti specificati ovvero il sistema deve permettere all'utente di poter eseguire ogni azione e agli assistenti di poter comunicare con l'utente in maniera efficiente.
+* **Affidabilità**= il sistema deve funzionare correttamente e gestire gli errori.
+* **Efficienza** = le operazioni principali devono essere eseguite senza ritardi inutili perciò ogni azione svolta in prestazioni normali del sistema deve essere svolta in 2 secondi, Per esempio: la ricerca delle biciclette disponibili deve restituire i risultati entro 2 secondi in condizioni normali di utilizzo.
+* **Integrità**= l’identità degli utenti può essere protetta tramite un username, le credenziali degli utenti devono essere protette.
+* **Usabilità** = l’interfaccia deve essere intuitiva e facile da usare, l’utente deve essere in grado di installare l’app.
   
-
 Altri requisiti da rispettare sono:
-* Manutenibilità: il codice deve essere organizzato, leggibile e facile da modificare.
-* Sicurezza: le informazioni degli utenti e le operazioni amministrative devono essere protette da adeguati controlli di accesso (password con hash, permessi per ruolo).
+* **Manutenibilità**: il codice deve essere organizzato, leggibile e facile da modificare.
+* **Sicurezza**: le informazioni degli utenti e le operazioni amministrative devono essere protette da adeguati controlli di accesso (password con hash, permessi per ruolo).
 
 ## 2.3 VINCOLI DEL SISTEMA:
 * Il sistema deve essere progettato su ecplise in linguaggio Java
@@ -81,7 +80,17 @@ Altri requisiti da rispettare sono:
 * Manutenzione: le biciclette segnalate come danneggiate o in manutenzione non possono essere noleggiate.
 * Sicurezza: le password degli utenti devono essere memorizzate in forma protetta.
 * Gestione amministrativa: le operazioni di amministrazione devono essere accessibili esclusivamente agli utenti con ruolo amministratore.
-
+| Elemento | Categoria corretta |
+|---|---|
+| Utilizzo di Java | Vincolo tecnologico |
+| Utilizzo di Eclipse | Vincolo tecnologico |
+| Utilizzo di StarUML | Vincolo relativo alla modellazione |
+| Database relazionale | Vincolo tecnologico |
+| Autenticazione obbligatoria | Requisito funzionale / di sicurezza |
+| Ruoli e permessi | Requisito funzionale / di sicurezza |
+| Codice univoco della bicicletta | Regola di business |
+| Bicicletta disponibile per il noleggio | Regola di business |
+| Password protette | Requisito di sicurezza |
 ## 2.4 REGOLE: 
 * Il cliente può prenotare solo le bici disponibili e non più di una alla volta.
 * L'account del cliente deve essere verificato tramite email o sms.
