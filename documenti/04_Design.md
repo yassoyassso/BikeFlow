@@ -20,12 +20,10 @@ il software è composto da 3 livelli:
 2. Business Logic Layer: classi che elaborano le richieste e applicano le regole del sistema.
 3. Data Access Layer: classi che recuperano e salvano i dati nel database.
 ## 3. PROGETTAZIONE DEI COMPONENTI
-
-## 3. Progettazione dei componenti
-Il sistema BikeFlow è suddiviso in cinque componenti principali, ciascuno responsabile di un insieme specifico di funzionalità. Questa suddivisione permette di organizzare il software in moduli distinti, riducendo le dipendenze tra le diverse parti del sistema e facilitandone lo sviluppo e la manutenzione.
+Il sistema BikeFlow è composto da 5 parti principali suddivise per 3 componenti , ciascuno responsabile di un insieme specifico di funzionalità. Questa suddivisione permette di organizzare il software in moduli distinti, riducendo le dipendenze tra le diverse parti del sistema e facilitandone lo sviluppo e la manutenzione.
 I componenti collaborano tra loro per gestire l'intero processo di utilizzo del servizio di bikesharing, dalla registrazione dell'utente fino alla conclusione del noleggio e al pagamento.
-### 3.1 Gestione degli utenti( Sara)
-La componente di gestione degli utenti( Sara Onunifi) si occupa delle operazioni relative agli account e ai dati personali degli utenti registrati a BikeFlow. Gestisce perciò la registrazione, l'autenticazione e l'accesso al profilo personale, consentendo inoltre la consultazione e la modifica delle informazioni associate all'account.
+### 3.1 Gestione degli utenti( Sara Onunifi)
+La componente di gestione degli utenti si occupa delle operazioni relative agli account e ai dati personali degli utenti registrati a BikeFlow. Gestisce perciò la registrazione, l'autenticazione e l'accesso al profilo personale, consentendo inoltre la consultazione e la modifica delle informazioni associate all'account.
 Questa componente permette di identificare gli utenti e di verificare i rispettivi ruoli e permessi, assicurando che ciascuno possa accedere esclusivamente alle funzionalità autorizzate.
 
 ### 3.2 Gestione di biciclette e stazioni(Amine)
@@ -51,12 +49,12 @@ Questo componente consente di mantenere il controllo generale sul funzionamento 
 ## 4. PROGETTAZIONE DELLE CLASSI
 Si desceivono le classi che volgono tali operazioni:
 #### 1. UTENTE
-Rappresenta una persona registrata su BikeFlow.
-- Responsabilità: gestire le informazioni dell'account e l'autenticazione.
+Rappresenta una persona registrata su BikeFlow, un cliente o un dipendente.
+- Responsabilità: gestisce le informazioni del proprio dell'account e l'autenticazione tramite le credenziali.
 - Attributi: idUtente, nome, email, telefono, password.
 - Metodi: accesso().
 #### 2. AMMINISTRATORE
-Rappresenta un utente con privilegi amministrativi.
+E' la classe generata dall'utente e rappresenta un utente con privilegi amministrativi.
 - Responsabilità: gestire le operazioni di amministrazione.
 - Attributi: eredita quelli di Utente.
 - Metodi: modificaCosti(), accessoDati(), consultaReport(), riceveSegnalazione().
