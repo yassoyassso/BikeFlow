@@ -1,4 +1,4 @@
-Questo documento descrive come testerete BikeFlow per individuare errori e verificare che i requisiti siano rispettati.
+Questo documento descrive come testeremo BikeFlow per individuare errori e verificare che i requisiti siano rispettati.
 1. Introduzione
 Spiega:
 - A cosa serve il documento.
