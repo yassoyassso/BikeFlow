@@ -1,4 +1,4 @@
-## design
+## Design
 Questo documento spiega le scelte progettuali fatte per trasformare i requisiti di BikeFlow in una struttura software concreta.
 Come si presenta BikeFlow e come interagisce il cliente con l'applicazione?
 | Sezione |  |
