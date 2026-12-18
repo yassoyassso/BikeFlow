@@ -40,7 +40,7 @@ La ripartizione segue cinque principi:
 
 ## 3. Moduli di sviluppo
 
-### 3.1 Componente 1 – Utenti e amministrazione (Sara Ouninifi)
+### 3.1 Componente 1 – Utenti e amministrazione (Sara Ounifi)
 
 | Voce | Contenuto |
 |---|---|
@@ -92,7 +92,7 @@ Le interfacce tra i tre moduli sono concordate insieme all’inizio di ogni iter
 * **Pacchetti di lavoro:** WP2, WP3c, WP9, WP12 e la parte di WP11 sui documenti 1, 3 e 6.
 * **Autorità:** decide il merge delle pull request sul branch *main* dopo la review e dichiara chiusa l’iterazione.
 
-### 4.2 Responsabile requisiti e modellazione (Sara Ouninifi) – 34 ore
+### 4.2 Responsabile requisiti e modellazione (Sara Ounifi) – 34 ore
 
 **Missione:** garantire che il sistema realizzi ciò che serve e che sia descritto con modelli corretti.
 
