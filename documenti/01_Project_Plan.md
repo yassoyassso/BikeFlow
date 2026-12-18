@@ -285,16 +285,16 @@ Il progetto è suddiviso in pacchetti di lavoro per organizzare le attività e d
 
 | Pacchetto | Attività | Responsabile | Iter. |
 |---|---|---|---|
-| WP1 – Analisi dei requisiti | Identificare attori e requisiti funzionali e non funzionali | Resp. requisiti e modellazione | Avvio, It.1–4 |
+| WP1 – Analisi dei requisiti | Identificare attori e requisiti funzionali e non funzionali | Resp. requisiti e modellazione(sara) | Avvio, It.1–4 |
 | WP2 – Pianificazione | Definire obiettivi, calendario, rischi e responsabilità | Project manager(Yassir Khariche) | Avvio |
-| WP3 – Modellazione UML | Creare i diagrammi UML richiesti | Resp. requisiti e modellazione | Avvio, It.1–3 |
+| WP3 – Modellazione UML | Creare i diagrammi UML richiesti | Resp. requisiti e modellazione (sara) | Avvio, It.1–3 |
 | WP4 – Gestione utenti | Registrazione, accesso e profili | Sara Onunifi | It.1 |
 | WP5 – Biciclette e stazioni | Biciclette, stazioni, disponibilità, guasti e manutenzione | Amine Guelmine | It.1, It.3 |
 | WP6 – Gestione noleggi | Prenotazioni, noleggi e restituzioni | Yassir Khariche | It.2 |
 | WP7 – Gestione pagamenti | Calcolo dei costi e pagamenti simulati | Yassir Khariche | It.2 |
 | WP8 – Abbonamenti e amministrazione | Abbonamenti, funzioni amministrative, report | Sara Onunifi| It.3, It.4 |
 | WP9 – Database e integrazione | Accesso al database e integrazione dei moduli | Configuration manager(Yassir khariche) | It.1–4 |
-| WP10 – Test | Implementare ed eseguire test JUnit, misurare la copertura | Resp. qualità e test | It.1–4 |
+| WP10 – Test | Implementare ed eseguire test JUnit, misurare la copertura | Resp. qualità e test(amine) | It.1–4 |
 | WP11 – Documentazione | Preparare la documentazione tecnica (6 documenti) | Project manager(Yassir Khariche) | It.1–4 |
 | WP12 – Consegna finale | Verificare l’applicazione e preparare la presentazione | Project manager(Yassir Khariche) | Chiusura |
 
